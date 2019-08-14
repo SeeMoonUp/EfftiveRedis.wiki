@@ -4,7 +4,7 @@
 * [Redis为什么这么快？](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Redis%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%99%E4%B9%88%E5%BF%AB%EF%BC%9F)
 # 知识点
 * [数据结构](https://github.com/SeeMoonUp/EfftiveRedis/wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
-* [持久化](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Redis%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)
+* [持久化](https://github.com/SeeMoonUp/EfftiveRedis/wiki/%E6%8C%81%E4%B9%85%E5%8C%96)
 * [内存](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Redis%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)
 * [线程模型](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Redis%E7%BA%BF%E7%A8%8B%E6%A8%A1%E5%9E%8B)
 * [缓存设计](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Redis%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)
