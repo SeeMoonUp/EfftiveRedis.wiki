@@ -1,12 +1,3 @@
----
-title: Redis线程模型
-tags: 
-  - redis
-  - IO模型
-categories: 
-  - redis
----
-
 ## Redis 是个单线程程序
 
 这点必须铭记。
@@ -103,7 +94,4 @@ Redis 会优先选择时间复杂度为 `O(1)` 的 I/O 多路复用函数作为�
 
 [Redis 深度历险：核心原理与应用实践](https://juejin.im/book/5afc2e5f6fb9a07a9b362527/section/5afc3625f265da0b9c10d2a7)
 
->有不足之处还望不吝赐教 欢迎关注
->
->未经作者允许 请勿转载，谢谢 :)
 
