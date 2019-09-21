@@ -9,7 +9,7 @@
 * [线程模型](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Redis%E7%BA%BF%E7%A8%8B%E6%A8%A1%E5%9E%8B)
 * [集群](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Redis%E9%9B%86%E7%BE%A4)
 # 小功能大作用
-* [事务](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Pipeline%E5%92%8C%E4%BA%8B%E5%8A%A1)
+* [管道和事务](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Pipeline%E5%92%8C%E4%BA%8B%E5%8A%A1)
 # 应用
 * [缓存设计](https://github.com/SeeMoonUp/EfftiveRedis/wiki/Redis%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F)
 * [分布式锁](https://github.com/SeeMoonUp/EfftiveRedis/wiki/%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81)
